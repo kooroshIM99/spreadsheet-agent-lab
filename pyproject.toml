@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spreadsheet-agent-lab"
+version = "0.1.0"
+description = "A non-coding spreadsheet repair agent lab for SpreadsheetBench 2"
+requires-python = ">=3.11,<3.15"
+dependencies = [
+  "openai>=2.15.0",
+  "openpyxl>=3.1.5",
+]
+
+[project.optional-dependencies]
+dev = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
